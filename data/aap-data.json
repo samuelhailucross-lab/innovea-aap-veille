@@ -2,7 +2,7 @@
   "meta": {
     "lastUpdated": "2026-11-02",
     "updatedBy": "Admin",
-    "lastScan": "2026-11-23"
+    "lastScan": "2026-11-30"
   },
   "guichets": [
     {
@@ -771,6 +771,123 @@
       "url": "https://esante.gouv.fr/soutenir-linnovation-dans-le-secteur-medico-social-premiere-edition-de-lappel-projets-structures-30",
       "deadline": null,
       "description": "Nouveau lien apparu sur ANS — appels à projets e-santé. Ouvrir la page pour vérifier la date de clôture."
+    },
+    {
+      "id": "eu-eu4h-2027-sante-01-pj-08",
+      "kind": "nouveau",
+      "source": "EU-FT",
+      "detectedAt": "2026-11-30",
+      "nom": "Call for proposals for Artificial Intelligence for smart European Health Data Space compliance support (DG SANTE) - DI-g-26-24",
+      "organisme": "EU4Health / HaDEA",
+      "niveau": "EU",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-01-pj-08",
+      "deadline": "2027-02-24",
+      "callId": "EU4H-2027-SANTE-01-PJ-08",
+      "description": "Appel ouvert. Call : EU4H SANTE Open Calls WP2026 first wave."
+    },
+    {
+      "id": "eu-eu4h-2027-sante-01-pj-09",
+      "kind": "nouveau",
+      "source": "EU-FT",
+      "detectedAt": "2026-11-30",
+      "nom": "Call for proposals for advancing Artificial Intelligence in healthcare through local performance assessment (DG SANTE) - DI-g-26-25",
+      "organisme": "EU4Health / HaDEA",
+      "niveau": "EU",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-01-pj-09",
+      "deadline": "2027-02-24",
+      "callId": "EU4H-2027-SANTE-01-PJ-09",
+      "description": "Appel ouvert. Call : EU4H SANTE Open Calls WP2026 first wave."
+    },
+    {
+      "id": "eu-eu4h-2027-sante-01-pj-06",
+      "kind": "nouveau",
+      "source": "EU-FT",
+      "detectedAt": "2026-11-30",
+      "nom": "Call for proposals to facilitate the use of emerging AI tools in primary care and the required health workforce skills (DG SANTE) - HS-g-26-16",
+      "organisme": "EU4Health / HaDEA",
+      "niveau": "EU",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-01-pj-06",
+      "deadline": "2027-02-24",
+      "callId": "EU4H-2027-SANTE-01-PJ-06",
+      "description": "Appel ouvert. Call : EU4H SANTE Open Calls WP2026 first wave."
+    },
+    {
+      "id": "eu-eu4h-2027-sante-01-pj-01",
+      "kind": "nouveau",
+      "source": "EU-FT",
+      "detectedAt": "2026-11-30",
+      "nom": "Call for proposals to support action for addressing health inequalities in people with intellectual and developmental disabilities across the EU, focusing on cardiovascular health (DG SANTE) - DP-g-26-09",
+      "organisme": "EU4Health / HaDEA",
+      "niveau": "EU",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-01-pj-01",
+      "deadline": "2027-02-24",
+      "callId": "EU4H-2027-SANTE-01-PJ-01",
+      "description": "Appel ouvert. Call : EU4H SANTE Open Calls WP2026 first wave."
+    },
+    {
+      "id": "eu-eu4h-2027-sante-01-pj-03",
+      "kind": "nouveau",
+      "source": "EU-FT",
+      "detectedAt": "2026-11-30",
+      "nom": "Call for proposals to support dissemination and evaluating the awareness level of the 5th edition of the European Code Against Cancer (DG SANTE) - CR/CV&NCD-g-26-13",
+      "organisme": "EU4Health / HaDEA",
+      "niveau": "EU",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-01-pj-03",
+      "deadline": "2027-02-24",
+      "callId": "EU4H-2027-SANTE-01-PJ-03",
+      "description": "Appel ouvert. Call : EU4H SANTE Open Calls WP2026 first wave."
+    },
+    {
+      "id": "eu-eu4h-2027-sante-01-pj-10",
+      "kind": "nouveau",
+      "source": "EU-FT",
+      "detectedAt": "2026-11-30",
+      "nom": "Call for proposals for designing the ecosystem for multimodal Artificial Intelligence driven prevention and early detection of neurodegenerative diseases (DG SANTE) - DI-g-26-26",
+      "organisme": "EU4Health / HaDEA",
+      "niveau": "EU",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-01-pj-10",
+      "deadline": "2027-02-24",
+      "callId": "EU4H-2027-SANTE-01-PJ-10",
+      "description": "Appel ouvert. Call : EU4H SANTE Open Calls WP2026 first wave."
+    },
+    {
+      "id": "eu-eu4h-2027-sante-01-pj-05",
+      "kind": "nouveau",
+      "source": "EU-FT",
+      "detectedAt": "2026-11-30",
+      "nom": "Call for proposals to support an EU flagship programme on cardiovascular diseases: a multidisciplinary and patient-centred approach to prevention, early detection, treatment and care (DG SANTE) - CR/CV&NCD-g-26-15",
+      "organisme": "EU4Health / HaDEA",
+      "niveau": "EU",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-01-pj-05",
+      "deadline": "2027-02-24",
+      "callId": "EU4H-2027-SANTE-01-PJ-05",
+      "description": "Appel ouvert. Call : EU4H SANTE Open Calls WP2026 first wave."
+    },
+    {
+      "id": "eu-eu4h-2027-sante-01-pj-07",
+      "kind": "nouveau",
+      "source": "EU-FT",
+      "detectedAt": "2026-11-30",
+      "nom": "Call for proposals for European Health Data Space Readiness Package for secondary use of health data (DG SANTE) - DI-g-26-23",
+      "organisme": "EU4Health / HaDEA",
+      "niveau": "EU",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-01-pj-07",
+      "deadline": "2027-02-24",
+      "callId": "EU4H-2027-SANTE-01-PJ-07",
+      "description": "Appel ouvert. Call : EU4H SANTE Open Calls WP2026 first wave."
+    },
+    {
+      "id": "eu-eu4h-2027-sante-01-pj-04",
+      "kind": "nouveau",
+      "source": "EU-FT",
+      "detectedAt": "2026-11-30",
+      "nom": "Call for proposals to support the continued implementation and sustainability of the inter-specialty cancer training programme (DG SANTE) - CR/CV&NCD-g-26-14",
+      "organisme": "EU4Health / HaDEA",
+      "niveau": "EU",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-01-pj-04",
+      "deadline": "2027-02-24",
+      "callId": "EU4H-2027-SANTE-01-PJ-04",
+      "description": "Appel ouvert. Call : EU4H SANTE Open Calls WP2026 first wave."
     }
   ],
   "traites": [
