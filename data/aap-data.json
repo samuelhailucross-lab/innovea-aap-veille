@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-11-02",
-    "updatedBy": "Admin",
+    "lastUpdated": "2026-12-11",
+    "updatedBy": "Admin (revue Claude)",
     "lastScan": "2026-12-07"
   },
   "guichets": [
@@ -30,7 +30,7 @@
           "label": "Relève 2 — clôture de l'AAP",
           "date": "2026-10-06",
           "statut": "ferme",
-          "notes": "Dernière relève : l'AAP est clos. Dépôt sur PICXEL. Porteur PME/ETI (individuel) ou consortium ≤ 6 partenaires mené par une entreprise. Surveiller une éventuelle nouvelle édition."
+          "notes": "Dernière relève : l'AAP est clos. Dépôt sur PICXEL. Porteur PME/ETI (individuel) ou consortium ≤ 6 partenaires mené par une entreprise. Surveiller une éventuelle nouvelle édition. Lauréats annoncés le 30/11/2026 : 9 nouveaux projets Grands Défis (21 M€) dans le cadre de 208 M€ pour 30 projets DM (dont Tech4Cure)."
         }
       ],
       "tags": [
@@ -88,10 +88,10 @@
       "url": "https://www.bpifrance.fr/nos-appels-a-projets-concours/appel-a-projets-industrialisation-et-capacites-sante-2030",
       "deadlines": [
         {
-          "label": "Guichet à relèves régulières",
-          "date": null,
-          "statut": "ouvert_continu",
-          "notes": "Dépôt à tout moment, instruit à la date de relève suivante"
+          "label": "Dernière relève",
+          "date": "2025-10-07",
+          "statut": "ferme",
+          "notes": "Dernière relève du 07/10/2025 (page Bpifrance) ; dispositif signalé comme non mobilisable. Surveiller une nouvelle édition."
         }
       ],
       "tags": [
@@ -117,10 +117,10 @@
       "url": "https://www.bpifrance.fr/nos-appels-a-projets-concours/appel-a-projets-evaluation-du-benefice-medico-economique-des-dispositifs-medicaux-numeriques-et-des-dispositifs-medicaux-dequipement",
       "deadlines": [
         {
-          "label": "Guichet ouvert en continu",
-          "date": null,
-          "statut": "ouvert_continu",
-          "notes": "Dépôt sur plateforme PICXEL — pas de deadline fixe"
+          "label": "Dernière relève",
+          "date": "2025-04-08",
+          "statut": "ferme",
+          "notes": "Dernière relève du 08/04/2025 (page Bpifrance). Surveiller une nouvelle édition."
         }
       ],
       "tags": [
@@ -150,9 +150,9 @@
       "deadlines": [
         {
           "label": "Campagne 2026-2027 — lettres d'intention",
-          "date": "2025-12-09",
-          "statut": "ferme",
-          "notes": "Lettres d'intention déposées fin 2025 — dépôt complet en cours, calendrier sur INNOVARC et sites GIRCI"
+          "date": "2027-01-12",
+          "statut": "ouvert",
+          "notes": "Dépôt des LI (PHRC-N, PHRIP, PREPS, PRME) sur INNOVARC avant le 12/01/2027 à 20h00. Note d'information DGRINES/RI1/2026/101 du 20/07/2026."
         }
       ],
       "tags": [
@@ -232,21 +232,42 @@
         {
           "label": "Step 2 — Batch 3",
           "date": "2026-05-06",
-          "statut": "ouvert"
+          "statut": "ferme"
         },
         {
           "label": "Step 2 — Batch 4",
           "date": "2026-07-08",
-          "statut": "ouvert"
+          "statut": "ferme"
         },
         {
           "label": "Step 2 — Batch 5",
           "date": "2026-09-02",
-          "statut": "ouvert"
+          "statut": "ferme"
         },
         {
           "label": "Step 2 — Batch 6",
           "date": "2026-11-04",
+          "statut": "ferme"
+        },
+        {
+          "label": "Step 2 — Batch 1 (2027)",
+          "date": "2027-01-20",
+          "statut": "ouvert",
+          "notes": "Une source (Deloitte) indique le 3 février 2027 — à confirmer sur le site EIC."
+        },
+        {
+          "label": "Step 2 — Batch 2 (2027)",
+          "date": "2027-03-17",
+          "statut": "ouvert"
+        },
+        {
+          "label": "Step 2 — Batch 3 (2027)",
+          "date": "2027-09-01",
+          "statut": "ouvert"
+        },
+        {
+          "label": "Step 2 — Batch 4 (2027)",
+          "date": "2027-11-04",
           "statut": "ouvert"
         }
       ],
@@ -278,12 +299,12 @@
         {
           "label": "Pathfinder Open 2026",
           "date": "2026-05-12",
-          "statut": "ouvert"
+          "statut": "ferme"
         },
         {
           "label": "Pathfinder Challenges 2026",
           "date": "2026-10-28",
-          "statut": "ouvert"
+          "statut": "ferme"
         }
       ],
       "tags": [
@@ -312,7 +333,7 @@
         {
           "label": "EIC Transition 2026",
           "date": "2026-09-16",
-          "statut": "ouvert"
+          "statut": "ferme"
         }
       ],
       "tags": [
@@ -345,7 +366,7 @@
         {
           "label": "Lot principal 2026",
           "date": "2026-09-15",
-          "statut": "ouvert",
+          "statut": "ferme",
           "notes": "Date indicative — vérifier sur Funding & Tenders Portal"
         }
       ],
@@ -375,10 +396,16 @@
       "url": "https://eithealth.eu/programmes/",
       "deadlines": [
         {
-          "label": "Appels 2026 en cours d'ouverture",
-          "date": null,
-          "statut": "a_surveiller",
-          "notes": "Programmes annuels — vérifier eithealth.eu/programmes/"
+          "label": "Innovation Validation Call 2027",
+          "date": "2027-01-13",
+          "statut": "ouvert",
+          "notes": "DM numériques / IA, IML 6→7 ; jusqu'à 50 % du budget, max 850 K€ par projet. Heure limite : 16h00 ou 17h00 CET selon les sources — vérifier sur eithealth.eu."
+        },
+        {
+          "label": "Innovation Uptake Call 2026",
+          "date": "2026-09-16",
+          "statut": "ferme",
+          "notes": "Jusqu'à 650 K€ par projet. Surveiller l'édition 2027."
         }
       ],
       "tags": [
@@ -495,7 +522,7 @@
         {
           "label": "HORIZON-EIC-2026-ACCELERATOR-01",
           "date": "2026-11-04",
-          "statut": "ouvert",
+          "statut": "ferme",
           "notes": "EIC Accelerator 2026 - Short proposal"
         }
       ],
@@ -594,302 +621,219 @@
       "aires": [
         "neuro"
       ]
-    }
-  ],
-  "candidats": [
+    },
     {
-      "id": "eu-horizon-hlth-2027-02-ind-02-two-stage",
-      "kind": "nouveau",
-      "source": "EU-FT",
-      "detectedAt": "2026-11-02",
+      "id": "horizon-hlth-2027-02-ind-02-two-stage",
       "nom": "Portable and versatile Point-of-care diagnostics",
       "organisme": "Commission européenne / HaDEA",
       "niveau": "EU",
+      "type": "À préciser",
+      "trl": "—",
+      "scope": "Appel ouvert. Call : Cluster 1 - Health (Two stage - 2027). Échéances : 2027-02-17, 2027-09-16.",
+      "cibles": [],
+      "budget_projet": "—",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-02-ind-02-two-stage",
-      "deadline": "2027-02-17",
-      "callId": "HORIZON-HLTH-2027-02-IND-02-two-stage",
-      "description": "Appel ouvert. Call : Cluster 1 - Health (Two stage - 2027). Échéances : 2027-02-17, 2027-09-16."
+      "deadlines": [
+        {
+          "label": "HORIZON-HLTH-2027-02-IND-02-two-stage",
+          "date": "2027-02-17",
+          "statut": "ouvert",
+          "notes": "Portable and versatile Point-of-care diagnostics"
+        }
+      ],
+      "tags": [],
+      "aires": []
     },
     {
-      "id": "eu-horizon-hlth-2027-02-tool-01-two-stage",
-      "kind": "nouveau",
-      "source": "EU-FT",
-      "detectedAt": "2026-11-02",
+      "id": "horizon-hlth-2027-02-tool-01-two-stage",
       "nom": "Development of predictive biomarkers of disease progression and treatment response by using AI methodologies for chronic non-communicable diseases",
       "organisme": "Commission européenne / HaDEA",
       "niveau": "EU",
+      "type": "À préciser",
+      "trl": "—",
+      "scope": "Appel ouvert. Call : Cluster 1 - Health (Two stage - 2027). Échéances : 2027-02-17, 2027-09-16.",
+      "cibles": [],
+      "budget_projet": "—",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-02-tool-01-two-stage",
-      "deadline": "2027-02-17",
-      "callId": "HORIZON-HLTH-2027-02-TOOL-01-two-stage",
-      "description": "Appel ouvert. Call : Cluster 1 - Health (Two stage - 2027). Échéances : 2027-02-17, 2027-09-16."
+      "deadlines": [
+        {
+          "label": "HORIZON-HLTH-2027-02-TOOL-01-two-stage",
+          "date": "2027-02-17",
+          "statut": "ouvert",
+          "notes": "Development of predictive biomarkers of disease progression and treatment response by using AI methodologies for chronic non-communicable diseases"
+        }
+      ],
+      "tags": [],
+      "aires": []
     },
     {
-      "id": "page-bpi-tiers-lieux-2026-11-09",
-      "kind": "modifie",
-      "source": "page",
-      "detectedAt": "2026-11-09",
-      "nom": "Page modifiée : Grands Défis — Tiers lieux d'expérimentation MedTech",
-      "organisme": "Bpifrance / France 2030",
-      "niveau": "FR",
-      "url": "https://www.bpifrance.fr/nos-appels-a-projets-concours",
-      "deadline": null,
-      "guichetId": "bpi-tiers-lieux",
-      "description": "Nouveau texte sur la page : « Accueil Appels à projets et concours Tous les Appels à Projets Appels à projets 22/06/2026 au 18/11/2026 J-14 Appel à Projets France-Allemagne L’appel à projets Bpifrance / ZIM vise à promouvoir et soutenir financièremen… / Appels à projets 01/10/2026 au 01/12/2026 J-27 Innowwide : / En savoir plus Appels à projets 14/10/2026 au 04/12/2026 J-29 Prenez en charge le parcours de formation « Accélérateur Hauts-de-France 6 et 7 » à destination des Petites Entreprises (PE) La présente consultation a pour o… »"
-    },
-    {
-      "id": "lien-600ff382adb9933e",
-      "kind": "nouveau",
-      "source": "liens",
-      "detectedAt": "2026-11-09",
-      "nom": "Appels à projets (page courante)",
-      "organisme": "Agence du Numérique en Santé (ANS)",
-      "niveau": "FR",
-      "url": "https://esante.gouv.fr/lagence/appels-a-projets",
-      "deadline": null,
-      "description": "Nouveau lien apparu sur ANS — appels à projets e-santé. Ouvrir la page pour vérifier la date de clôture."
-    },
-    {
-      "id": "eu-horizon-miss-2027-02-cancer-06",
-      "kind": "nouveau",
-      "source": "EU-FT",
-      "detectedAt": "2026-11-16",
-      "nom": "Support a Young Cancer Survivor Quality of Life (QoL) research programme by cancer charities and funding agencies",
-      "organisme": "Commission européenne / Horizon Europe",
-      "niveau": "EU",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2027-02-cancer-06",
-      "deadline": "2027-09-16",
-      "callId": "HORIZON-MISS-2027-02-CANCER-06",
-      "description": "Appel à venir (pas encore ouvert). Call : Supporting the implementation of the Cancer Mission."
-    },
-    {
-      "id": "eu-horizon-eic-2027-pathfinderopen-two-stage",
-      "kind": "nouveau",
-      "source": "EU-FT",
-      "detectedAt": "2026-11-16",
+      "id": "horizon-eic-2027-pathfinderopen-two-stage",
       "nom": "HORIZON-EIC-2027-PATHFINDEROPEN-two-stage",
       "organisme": "Commission européenne / EIC",
       "niveau": "EU",
+      "type": "À préciser",
+      "trl": "—",
+      "scope": "Appel à venir (pas encore ouvert). Call : EIC PATHFINDER 2027. Échéances : 2027-02-25, 2027-09-16.",
+      "cibles": [],
+      "budget_projet": "—",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eic-2027-pathfinderopen-two-stage",
-      "deadline": "2027-02-25",
-      "callId": "HORIZON-EIC-2027-PATHFINDEROPEN-two-stage",
-      "description": "Appel à venir (pas encore ouvert). Call : EIC PATHFINDER 2027. Échéances : 2027-02-25, 2027-09-16."
+      "deadlines": [
+        {
+          "label": "HORIZON-EIC-2027-PATHFINDEROPEN-two-stage",
+          "date": "2027-02-25",
+          "statut": "ouvert",
+          "notes": "HORIZON-EIC-2027-PATHFINDEROPEN-two-stage"
+        }
+      ],
+      "tags": [],
+      "aires": []
     },
     {
-      "id": "eu-horizon-eic-2027-accelerator-01",
-      "kind": "nouveau",
-      "source": "EU-FT",
-      "detectedAt": "2026-11-16",
-      "nom": "Short proposal",
-      "organisme": "Commission européenne / EIC",
-      "niveau": "EU",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eic-2027-accelerator-01",
-      "deadline": "2027-12-16",
-      "callId": "HORIZON-EIC-2027-ACCELERATOR-01",
-      "description": "Appel ouvert. Call : Short proposal."
-    },
-    {
-      "id": "page-anap-achats-innovants-2026-2026-11-23",
-      "kind": "modifie",
-      "source": "page",
-      "detectedAt": "2026-11-23",
-      "nom": "Page modifiée : AAP Achats publics innovants — Établissements de santé",
-      "organisme": "ANAP / AIS / DGOS — France 2030",
-      "niveau": "FR",
-      "url": "https://demarche.numerique.gouv.fr/commencer/aap-achats-innovants-2026",
-      "deadline": null,
-      "guichetId": "anap-achats-innovants-2026",
-      "description": "Nouveau texte sur la page : « FranceConnect est la solution proposée par l’État pour sécuriser et simplifier la connexion à vos services en ligne. »"
-    },
-    {
-      "id": "lien-3f53edf9ada866c9",
-      "kind": "nouveau",
-      "source": "liens",
-      "detectedAt": "2026-11-23",
-      "nom": "Découvrez l’appel à projets Adoption des innovations Sanitaire",
-      "organisme": "Agence du Numérique en Santé (ANS)",
-      "niveau": "FR",
-      "url": "https://esante.gouv.fr/extension-de-l-appel-projets-adoption-des-innovations",
-      "deadline": null,
-      "description": "Nouveau lien apparu sur ANS — appels à projets e-santé. Ouvrir la page pour vérifier la date de clôture."
-    },
-    {
-      "id": "lien-86e1aefc783a457a",
-      "kind": "nouveau",
-      "source": "liens",
-      "detectedAt": "2026-11-23",
-      "nom": "Découvrez l’appel à projets Adoption des innovations Médico-social",
-      "organisme": "Agence du Numérique en Santé (ANS)",
-      "niveau": "FR",
-      "url": "https://esante.gouv.fr/l-agence/innovation/appels-projets/lancement-de-l-appel-projets-adoption-des-innovations",
-      "deadline": null,
-      "description": "Nouveau lien apparu sur ANS — appels à projets e-santé. Ouvrir la page pour vérifier la date de clôture."
-    },
-    {
-      "id": "lien-3c3739255f7ac131",
-      "kind": "nouveau",
-      "source": "liens",
-      "detectedAt": "2026-11-23",
-      "nom": "Retrouvez les 8 projets lauréats",
-      "organisme": "Agence du Numérique en Santé (ANS)",
-      "niveau": "FR",
-      "url": "https://esante.gouv.fr/lagence/appels-a-projets/structures-30-laureats-de-l-edition-2025",
-      "deadline": null,
-      "description": "Nouveau lien apparu sur ANS — appels à projets e-santé. Ouvrir la page pour vérifier la date de clôture."
-    },
-    {
-      "id": "lien-9f6f0936b25684ce",
-      "kind": "nouveau",
-      "source": "liens",
-      "detectedAt": "2026-11-23",
-      "nom": "Découvrez les lauréats",
-      "organisme": "Agence du Numérique en Santé (ANS)",
-      "niveau": "FR",
-      "url": "https://esante.gouv.fr/appel-projets-evolution-du-dossier-communicant-de-cancerologie-dcc-les-laureats",
-      "deadline": null,
-      "description": "Nouveau lien apparu sur ANS — appels à projets e-santé. Ouvrir la page pour vérifier la date de clôture."
-    },
-    {
-      "id": "lien-9a0ad4c99d403d70",
-      "kind": "nouveau",
-      "source": "liens",
-      "detectedAt": "2026-11-23",
-      "nom": "Retrouvez les projets des 8 lauréats et les bilans réalisés",
-      "organisme": "Agence du Numérique en Santé (ANS)",
-      "niveau": "FR",
-      "url": "https://esante.gouv.fr/appel-projets-structures-3-0-laureats-2022",
-      "deadline": null,
-      "description": "Nouveau lien apparu sur ANS — appels à projets e-santé. Ouvrir la page pour vérifier la date de clôture."
-    },
-    {
-      "id": "lien-4114df6a18f772d3",
-      "kind": "nouveau",
-      "source": "liens",
-      "detectedAt": "2026-11-23",
-      "nom": "Retrouvez les projets des 10 lauréats et les bilans réalisés",
-      "organisme": "Agence du Numérique en Santé (ANS)",
-      "niveau": "FR",
-      "url": "https://esante.gouv.fr/soutenir-linnovation-dans-le-secteur-medico-social-premiere-edition-de-lappel-projets-structures-30",
-      "deadline": null,
-      "description": "Nouveau lien apparu sur ANS — appels à projets e-santé. Ouvrir la page pour vérifier la date de clôture."
-    },
-    {
-      "id": "eu-eu4h-2027-sante-01-pj-08",
-      "kind": "nouveau",
-      "source": "EU-FT",
-      "detectedAt": "2026-11-30",
-      "nom": "Call for proposals for Artificial Intelligence for smart European Health Data Space compliance support (DG SANTE) - DI-g-26-24",
-      "organisme": "EU4Health / HaDEA",
-      "niveau": "EU",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-01-pj-08",
-      "deadline": "2027-02-24",
-      "callId": "EU4H-2027-SANTE-01-PJ-08",
-      "description": "Appel ouvert. Call : EU4H SANTE Open Calls WP2026 first wave."
-    },
-    {
-      "id": "eu-eu4h-2027-sante-01-pj-09",
-      "kind": "nouveau",
-      "source": "EU-FT",
-      "detectedAt": "2026-11-30",
-      "nom": "Call for proposals for advancing Artificial Intelligence in healthcare through local performance assessment (DG SANTE) - DI-g-26-25",
-      "organisme": "EU4Health / HaDEA",
-      "niveau": "EU",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-01-pj-09",
-      "deadline": "2027-02-24",
-      "callId": "EU4H-2027-SANTE-01-PJ-09",
-      "description": "Appel ouvert. Call : EU4H SANTE Open Calls WP2026 first wave."
-    },
-    {
-      "id": "eu-eu4h-2027-sante-01-pj-06",
-      "kind": "nouveau",
-      "source": "EU-FT",
-      "detectedAt": "2026-11-30",
+      "id": "eu4h-2027-sante-01-pj-06",
       "nom": "Call for proposals to facilitate the use of emerging AI tools in primary care and the required health workforce skills (DG SANTE) - HS-g-26-16",
       "organisme": "EU4Health / HaDEA",
       "niveau": "EU",
+      "type": "À préciser",
+      "trl": "—",
+      "scope": "Appel ouvert. Call : EU4H SANTE Open Calls WP2026 first wave.",
+      "cibles": [],
+      "budget_projet": "—",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-01-pj-06",
-      "deadline": "2027-02-24",
-      "callId": "EU4H-2027-SANTE-01-PJ-06",
-      "description": "Appel ouvert. Call : EU4H SANTE Open Calls WP2026 first wave."
+      "deadlines": [
+        {
+          "label": "EU4H-2027-SANTE-01-PJ-06",
+          "date": "2027-02-24",
+          "statut": "ouvert",
+          "notes": "Call for proposals to facilitate the use of emerging AI tools in primary care and the required health workforce skills (DG SANTE) - HS-g-26-16"
+        }
+      ],
+      "tags": [],
+      "aires": []
     },
     {
-      "id": "eu-eu4h-2027-sante-01-pj-01",
-      "kind": "nouveau",
-      "source": "EU-FT",
-      "detectedAt": "2026-11-30",
-      "nom": "Call for proposals to support action for addressing health inequalities in people with intellectual and developmental disabilities across the EU, focusing on cardiovascular health (DG SANTE) - DP-g-26-09",
-      "organisme": "EU4Health / HaDEA",
-      "niveau": "EU",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-01-pj-01",
-      "deadline": "2027-02-24",
-      "callId": "EU4H-2027-SANTE-01-PJ-01",
-      "description": "Appel ouvert. Call : EU4H SANTE Open Calls WP2026 first wave."
-    },
-    {
-      "id": "eu-eu4h-2027-sante-01-pj-03",
-      "kind": "nouveau",
-      "source": "EU-FT",
-      "detectedAt": "2026-11-30",
-      "nom": "Call for proposals to support dissemination and evaluating the awareness level of the 5th edition of the European Code Against Cancer (DG SANTE) - CR/CV&NCD-g-26-13",
-      "organisme": "EU4Health / HaDEA",
-      "niveau": "EU",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-01-pj-03",
-      "deadline": "2027-02-24",
-      "callId": "EU4H-2027-SANTE-01-PJ-03",
-      "description": "Appel ouvert. Call : EU4H SANTE Open Calls WP2026 first wave."
-    },
-    {
-      "id": "eu-eu4h-2027-sante-01-pj-10",
-      "kind": "nouveau",
-      "source": "EU-FT",
-      "detectedAt": "2026-11-30",
-      "nom": "Call for proposals for designing the ecosystem for multimodal Artificial Intelligence driven prevention and early detection of neurodegenerative diseases (DG SANTE) - DI-g-26-26",
-      "organisme": "EU4Health / HaDEA",
-      "niveau": "EU",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-01-pj-10",
-      "deadline": "2027-02-24",
-      "callId": "EU4H-2027-SANTE-01-PJ-10",
-      "description": "Appel ouvert. Call : EU4H SANTE Open Calls WP2026 first wave."
-    },
-    {
-      "id": "eu-eu4h-2027-sante-01-pj-05",
-      "kind": "nouveau",
-      "source": "EU-FT",
-      "detectedAt": "2026-11-30",
-      "nom": "Call for proposals to support an EU flagship programme on cardiovascular diseases: a multidisciplinary and patient-centred approach to prevention, early detection, treatment and care (DG SANTE) - CR/CV&NCD-g-26-15",
-      "organisme": "EU4Health / HaDEA",
-      "niveau": "EU",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-01-pj-05",
-      "deadline": "2027-02-24",
-      "callId": "EU4H-2027-SANTE-01-PJ-05",
-      "description": "Appel ouvert. Call : EU4H SANTE Open Calls WP2026 first wave."
-    },
-    {
-      "id": "eu-eu4h-2027-sante-01-pj-07",
-      "kind": "nouveau",
-      "source": "EU-FT",
-      "detectedAt": "2026-11-30",
+      "id": "eu4h-2027-sante-01-pj-07",
       "nom": "Call for proposals for European Health Data Space Readiness Package for secondary use of health data (DG SANTE) - DI-g-26-23",
       "organisme": "EU4Health / HaDEA",
       "niveau": "EU",
+      "type": "À préciser",
+      "trl": "—",
+      "scope": "Appel ouvert. Call : EU4H SANTE Open Calls WP2026 first wave.",
+      "cibles": [],
+      "budget_projet": "—",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-01-pj-07",
-      "deadline": "2027-02-24",
-      "callId": "EU4H-2027-SANTE-01-PJ-07",
-      "description": "Appel ouvert. Call : EU4H SANTE Open Calls WP2026 first wave."
+      "deadlines": [
+        {
+          "label": "EU4H-2027-SANTE-01-PJ-07",
+          "date": "2027-02-24",
+          "statut": "ouvert",
+          "notes": "Call for proposals for European Health Data Space Readiness Package for secondary use of health data (DG SANTE) - DI-g-26-23"
+        }
+      ],
+      "tags": [],
+      "aires": []
     },
     {
-      "id": "eu-eu4h-2027-sante-01-pj-04",
-      "kind": "nouveau",
-      "source": "EU-FT",
-      "detectedAt": "2026-11-30",
-      "nom": "Call for proposals to support the continued implementation and sustainability of the inter-specialty cancer training programme (DG SANTE) - CR/CV&NCD-g-26-14",
+      "id": "eu4h-2027-sante-01-pj-08",
+      "nom": "Call for proposals for Artificial Intelligence for smart European Health Data Space compliance support (DG SANTE) - DI-g-26-24",
       "organisme": "EU4Health / HaDEA",
       "niveau": "EU",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-01-pj-04",
-      "deadline": "2027-02-24",
-      "callId": "EU4H-2027-SANTE-01-PJ-04",
-      "description": "Appel ouvert. Call : EU4H SANTE Open Calls WP2026 first wave."
+      "type": "À préciser",
+      "trl": "—",
+      "scope": "Appel ouvert. Call : EU4H SANTE Open Calls WP2026 first wave.",
+      "cibles": [],
+      "budget_projet": "—",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-01-pj-08",
+      "deadlines": [
+        {
+          "label": "EU4H-2027-SANTE-01-PJ-08",
+          "date": "2027-02-24",
+          "statut": "ouvert",
+          "notes": "Call for proposals for Artificial Intelligence for smart European Health Data Space compliance support (DG SANTE) - DI-g-26-24"
+        }
+      ],
+      "tags": [],
+      "aires": []
+    },
+    {
+      "id": "eu4h-2027-sante-01-pj-09",
+      "nom": "Call for proposals for advancing Artificial Intelligence in healthcare through local performance assessment (DG SANTE) - DI-g-26-25",
+      "organisme": "EU4Health / HaDEA",
+      "niveau": "EU",
+      "type": "À préciser",
+      "trl": "—",
+      "scope": "Appel ouvert. Call : EU4H SANTE Open Calls WP2026 first wave.",
+      "cibles": [],
+      "budget_projet": "—",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-01-pj-09",
+      "deadlines": [
+        {
+          "label": "EU4H-2027-SANTE-01-PJ-09",
+          "date": "2027-02-24",
+          "statut": "ouvert",
+          "notes": "Call for proposals for advancing Artificial Intelligence in healthcare through local performance assessment (DG SANTE) - DI-g-26-25"
+        }
+      ],
+      "tags": [],
+      "aires": []
+    },
+    {
+      "id": "eu4h-2027-sante-01-pj-10",
+      "nom": "Call for proposals for designing the ecosystem for multimodal Artificial Intelligence driven prevention and early detection of neurodegenerative diseases (DG SANTE) - DI-g-26-26",
+      "organisme": "EU4Health / HaDEA",
+      "niveau": "EU",
+      "type": "À préciser",
+      "trl": "—",
+      "scope": "Appel ouvert. Call : EU4H SANTE Open Calls WP2026 first wave.",
+      "cibles": [],
+      "budget_projet": "—",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-01-pj-10",
+      "deadlines": [
+        {
+          "label": "EU4H-2027-SANTE-01-PJ-10",
+          "date": "2027-02-24",
+          "statut": "ouvert",
+          "notes": "Call for proposals for designing the ecosystem for multimodal Artificial Intelligence driven prevention and early detection of neurodegenerative diseases (DG SANTE) - DI-g-26-26"
+        }
+      ],
+      "tags": [],
+      "aires": []
+    },
+    {
+      "id": "ans-adoption-innovations-2026",
+      "nom": "AAP Adoption des innovations 2026 — études d'usage (ANS / DGRINES)",
+      "organisme": "Agence du Numérique en Santé (ANS)",
+      "niveau": "FR",
+      "type": "cofinancement études d'usage",
+      "trl": "—",
+      "scope": "Cofinancement d'études d'usage portées par des entités expertes (tiers-lieux d'expérimentation, living labs) avec l'entreprise porteuse de la solution numérique.",
+      "cibles": [
+        "Entités expertes en études d'usage",
+        "Entreprises porteuses de solutions numériques"
+      ],
+      "budget_projet": "—",
+      "url": "https://esante.gouv.fr/lagence/appels-a-projets",
+      "deadlines": [
+        {
+          "label": "Volet médico-social",
+          "date": "2026-10-30",
+          "statut": "ferme"
+        },
+        {
+          "label": "Volet sanitaire",
+          "date": "2026-11-30",
+          "statut": "ferme",
+          "notes": "Surveiller une édition 2027."
+        }
+      ],
+      "tags": [
+        "ANS",
+        "santé numérique",
+        "adoption"
+      ],
+      "aires": []
     }
   ],
+  "candidats": [],
   "traites": [
     "eu-horizon-miss-2027-02-cancer-05",
     "eu-horizon-hlth-2027-03-tool-04",
@@ -899,6 +843,29 @@
     "fasep-2026-sante",
     "eu-horizon-miss-2027-02-cancer-02",
     "eu-horizon-miss-2027-02-cancer-04",
-    "eu-horizon-hlth-2027-02-disease-14-two-stage"
+    "eu-horizon-hlth-2027-02-disease-14-two-stage",
+    "eu-horizon-hlth-2027-02-ind-02-two-stage",
+    "eu-horizon-hlth-2027-02-tool-01-two-stage",
+    "page-bpi-tiers-lieux-2026-11-09",
+    "lien-600ff382adb9933e",
+    "eu-horizon-miss-2027-02-cancer-06",
+    "eu-horizon-eic-2027-pathfinderopen-two-stage",
+    "eu-horizon-eic-2027-accelerator-01",
+    "page-anap-achats-innovants-2026-2026-11-23",
+    "lien-3f53edf9ada866c9",
+    "lien-86e1aefc783a457a",
+    "lien-3c3739255f7ac131",
+    "lien-9f6f0936b25684ce",
+    "lien-9a0ad4c99d403d70",
+    "lien-4114df6a18f772d3",
+    "eu-eu4h-2027-sante-01-pj-08",
+    "eu-eu4h-2027-sante-01-pj-09",
+    "eu-eu4h-2027-sante-01-pj-06",
+    "eu-eu4h-2027-sante-01-pj-01",
+    "eu-eu4h-2027-sante-01-pj-03",
+    "eu-eu4h-2027-sante-01-pj-10",
+    "eu-eu4h-2027-sante-01-pj-05",
+    "eu-eu4h-2027-sante-01-pj-07",
+    "eu-eu4h-2027-sante-01-pj-04"
   ]
 }
