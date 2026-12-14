@@ -2,7 +2,7 @@
   "meta": {
     "lastUpdated": "2026-12-11",
     "updatedBy": "Admin (revue Claude)",
-    "lastScan": "2026-12-07"
+    "lastScan": "2026-12-14"
   },
   "guichets": [
     {
@@ -833,7 +833,21 @@
       "aires": []
     }
   ],
-  "candidats": [],
+  "candidats": [
+    {
+      "id": "page-bpi-tiers-lieux-2026-12-14",
+      "kind": "modifie",
+      "source": "page",
+      "detectedAt": "2026-12-14",
+      "nom": "Page modifiée : Grands Défis — Tiers lieux d'expérimentation MedTech",
+      "organisme": "Bpifrance / France 2030",
+      "niveau": "FR",
+      "url": "https://www.bpifrance.fr/nos-appels-a-projets-concours",
+      "deadline": null,
+      "guichetId": "bpi-tiers-lieux",
+      "description": "Nouveau texte sur la page : « Appels à projets 01/01/2026 au 15/12/2026 J-5 Appel à projets : / Déposer son dossier Tous les Appels à Projets Appels à projets 07/10/2026 au 20/01/2027 J-41 Appel à Projets Eureka France-Japon Bpifrance et NEDO s’allient pour promouvoir et soutenir financièrement des partenariats en … / Candidater Appels à projets 23/06/2026 au 21/01/2027 J-42 Appel à Projets du Cluster Eureka XECS Ce nouvel appel vise à promouvoir et financer les collaborations internationales ayant comme objet les composants et systèm… »"
+    }
+  ],
   "traites": [
     "eu-horizon-miss-2027-02-cancer-05",
     "eu-horizon-hlth-2027-03-tool-04",
